@@ -1,6 +1,7 @@
-﻿
+﻿  
 //Rachel Shulzinger
 
+//Q1
 #region question1
 static int[] GetMaxSubArray(int[] arr)
 {
@@ -34,59 +35,26 @@ static int[] GetMaxSubArray(int[] arr)
     return result;
 }
 
+/*
+ * logic:
+ * I solved it in time complexity O(n)
+ * I keep track of the current maximum sum and the maximum sum found so far.
+ * I also keep track of the start and end indices of the current subarray and the maximum subarray.
+ */
+
 #endregion
 
+//Q2
 #region question2
-public class Q2<TKey, TValue>
-{
-    // מחלקה פנימית לשמירת הערך יחד עם "חותמת הזמן" שלו
-    private class MyObj
-    {
-        public TValue Value { get; set; }
-        public long Time { get; set; }
-    }
 
-    private readonly Dictionary<TKey, MyObj> _table = new Dictionary<TKey, MyObj>();
-
-    private long _currentTimer = 0;
-    private long _lastSetAllTime = -1;
-    private TValue _setAllValue;
-
-    public void Set(TKey key, TValue val)
-    {
-        _currentTimer++;
-        if (_table.ContainsKey(key))
-        {
-            _table[key].Value = val;
-            _table[key].Time = _currentTimer;
-        }
-        else
-        {
-            _table[key] = new MyObj { Value = val, Time = _currentTimer };
-        }
-    }
-
-    public TValue Get(TKey key)
-    {
-        if (!_table.ContainsKey(key))
-        {
-            Console.WriteLine("the key does not exist.");
-            return default;
-        }
-        return _table[key].Time < _lastSetAllTime ? _setAllValue : _table[key].Value;
-    }
-
-    public void SetAll(TValue val)
-    {
-        _currentTimer++;
-        _setAllValue = val;
-        _lastSetAllTime = _currentTimer;
-    }
-
-}
-
+/*
+ * the solution for question 2 is implemented in the Question2 class in the file Question2.cs
+ * the class is a generic class that can work with any type of key and value.
+ * the class has three methods: Set, Get and SetAll.
+ */
 #endregion
 
+//Q3
 #region question3
 
 //הפונקציה מחזירה את אורך תת הרשימה לא יורדת מקסימלית
@@ -142,6 +110,7 @@ static LinkedList<int> MaxNonDownList(LinkedList<int> list)
 
 #endregion
 
+//Q4
 #region question4
 static int FindSubArraySumExactlyX(int[] arr, int x)
 {
@@ -180,6 +149,7 @@ static int FindSubArraySumExactlyX(int[] arr, int x)
 
 #endregion
 
+//Q5
 #region question5
 
 static int SurpriseEggs(int N, int S, int T)
