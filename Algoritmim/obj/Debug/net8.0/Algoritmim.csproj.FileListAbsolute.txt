@@ -1,0 +1,14 @@
+C:\Users\user1\Desktop\לימודים\Algoritmim\Algoritmim\bin\Debug\net8.0\Algoritmim.exe
+C:\Users\user1\Desktop\לימודים\Algoritmim\Algoritmim\bin\Debug\net8.0\Algoritmim.deps.json
+C:\Users\user1\Desktop\לימודים\Algoritmim\Algoritmim\bin\Debug\net8.0\Algoritmim.runtimeconfig.json
+C:\Users\user1\Desktop\לימודים\Algoritmim\Algoritmim\bin\Debug\net8.0\Algoritmim.dll
+C:\Users\user1\Desktop\לימודים\Algoritmim\Algoritmim\bin\Debug\net8.0\Algoritmim.pdb
+C:\Users\user1\Desktop\לימודים\Algoritmim\Algoritmim\obj\Debug\net8.0\Algoritmim.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user1\Desktop\לימודים\Algoritmim\Algoritmim\obj\Debug\net8.0\Algoritmim.AssemblyInfoInputs.cache
+C:\Users\user1\Desktop\לימודים\Algoritmim\Algoritmim\obj\Debug\net8.0\Algoritmim.AssemblyInfo.cs
+C:\Users\user1\Desktop\לימודים\Algoritmim\Algoritmim\obj\Debug\net8.0\Algoritmim.csproj.CoreCompileInputs.cache
+C:\Users\user1\Desktop\לימודים\Algoritmim\Algoritmim\obj\Debug\net8.0\Algoritmim.dll
+C:\Users\user1\Desktop\לימודים\Algoritmim\Algoritmim\obj\Debug\net8.0\refint\Algoritmim.dll
+C:\Users\user1\Desktop\לימודים\Algoritmim\Algoritmim\obj\Debug\net8.0\Algoritmim.pdb
+C:\Users\user1\Desktop\לימודים\Algoritmim\Algoritmim\obj\Debug\net8.0\Algoritmim.genruntimeconfig.cache
+C:\Users\user1\Desktop\לימודים\Algoritmim\Algoritmim\obj\Debug\net8.0\ref\Algoritmim.dll
